@@ -2,6 +2,15 @@
 
 Implement CRUD Operation for PhoneBook.
 
+Name of MySql Table is contactDetail and has following columns-
+
+| Field | Type | Description|Constraints|
+|-------|------|------------|-----------|
+|Id|int|Primary Key|Auto Increment|
+|Name|varchar(25)|Nameof person|
+|Mobile|varchar(10)|mobile number of person|Unique|
+|Email|varchar(30)|email of person|Unique|
+
 ## CRUD Apis
 
 ### 1. Add Contact Detail
